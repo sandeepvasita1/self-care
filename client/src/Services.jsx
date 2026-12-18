@@ -6,7 +6,7 @@ export default function Services()
         <>
       <div className="text-center"><h1 className="font-bold text-4xl">Our Services</h1>
       <h4 className="font-semibold pt-5 pb-20">Everything Self-Care offers today, and what is planned next.</h4></div>
-      <div className="grid grid-cols-3 gap-2 justify-items-center ">
+      <div className="grid grid-cols-3 gap-y-6 gap-x-6 justify-items-center">
         <div className="border-0 shadow-2xl rounded-2xl w-100 h-50 hover:shadow-x1 hover:-translate-y-2 hover:bg-[#F0F9FF] transition-all duration-300 ease-in-out cursor-pointer">
             <p><i className="fa-solid fa-stethoscope text-[#38BDF8] pl-5 text-2xl"></i></p>
             <p className="font-bold pl-5 pt-5">Doctor search & filtering </p>
