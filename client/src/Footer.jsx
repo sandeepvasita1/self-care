@@ -5,7 +5,7 @@ export default function Footer()
 {
     return(
         <>
-        <div className="bg-[#0F172A] flex gap-30 justify-between">
+        <div className="bg-[#0F172A] flex gap-20 justify-center">
             <div className=" pl-10"><i className="fa-solid fa-square-plus text-[#388DF8] text-2xl pr-2 pt-5"></i><span className="text-white font-bold text-2xl">Self</span><span className="text-[#38BDF8] text-2xl font-bold">-Care</span>
             <p className="h-50 w-40 text-white pt-5">Find trusted doctors,
                 book appointments online and keep your
