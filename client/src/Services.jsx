@@ -5,7 +5,7 @@ export default function Services() {
     return (
         <div className="ml-16 w-[calc(100%-4rem)]">
 
-            <div className="text-center">
+            <div className="text-center ">
                 <h1 className="font-bold text-4xl">Our Services</h1>
 
                 <h4 className="font-semibold pt-5 pb-20">
@@ -18,7 +18,7 @@ export default function Services() {
                 <div className="border-0 shadow-2xl rounded-2xl w-100 h-50 hover:-translate-y-2 transition-all duration-300 ease-in-out cursor-pointer">
                     <i className="fa-solid fa-stethoscope text-[#38BDF8] pl-5 pt-7 text-2xl"></i>
                     <p className="font-bold pl-5 pt-5">Doctor search & filtering</p>
-                    <p className="w-90 pl-5 pt-2">
+                    <p className="w-90 pl-5 pt-2 text-[#333b46] font-semibold">
                         Search by name or specialization, filter by rating and fee, and sort the results.
                     </p>
                 </div>
@@ -26,7 +26,7 @@ export default function Services() {
                 <div className="border-0 shadow-2xl rounded-2xl w-100 h-50 hover:-translate-y-2 transition-all duration-300 ease-in-out cursor-pointer">
                     <i className="fa-solid fa-calendar-check text-[#38BDF8] pl-5 pt-7 text-2xl"></i>
                     <p className="font-bold pl-5 pt-5">Online appointment booking</p>
-                    <p className="w-90 pl-5 pt-2">
+                    <p className="w-90 pl-5 pt-2 text-[#333b46] font-semibold">
                         Choose a date and an available slot. The doctor accepts or rejects and you see the status instantly.
                     </p>
                 </div>
@@ -34,7 +34,7 @@ export default function Services() {
                 <div className="border-0 shadow-2xl rounded-2xl w-100 h-50 hover:-translate-y-2 transition-all duration-300 ease-in-out cursor-pointer">
                     <i className="fa-solid fa-file-medical text-[#38BDF8] pl-5 pt-7 text-2xl"></i>
                     <p className="font-bold pl-5 pt-5">Medical records</p>
-                    <p className="w-90 pl-5 pt-2">
+                    <p className="w-90 pl-5 pt-2 text-[#333b46] font-semibold">
                         Upload PDF or image reports to a private, access-controlled record store.
                     </p>
                 </div>
@@ -42,7 +42,7 @@ export default function Services() {
                 <div className="border-0 shadow-2xl rounded-2xl w-100 h-50 hover:-translate-y-2 transition-all duration-300 ease-in-out cursor-pointer">
                     <i className="fa-solid fa-capsules text-[#38BDF8] pl-5 pt-7 text-2xl"></i>
                     <p className="font-bold pl-5 pt-5">Digital prescriptions</p>
-                    <p className="w-90 pl-5 pt-2">
+                    <p className="w-90 pl-5 pt-2 text-[#333b46] font-semibold">
                         Doctors issue prescriptions that patients can view and print or save as PDF.
                     </p>
                 </div>
@@ -50,7 +50,7 @@ export default function Services() {
                 <div className="border-0 shadow-2xl rounded-2xl w-100 h-50 hover:-translate-y-2 transition-all duration-300 ease-in-out cursor-pointer">
                     <i className="fa-solid fa-wallet text-[#38BDF8] pl-5 pt-7 text-2xl"></i>
                     <p className="font-bold pl-5 pt-5">Payments (demo)</p>
-                    <p className="w-90 pl-5 pt-2">
+                    <p className="w-90 pl-5 pt-2 text-[#333b46] font-semibold">
                         Fee display, payment records, receipts and refunds. This build uses a clearly labelled demo flow, no real gateway.
                     </p>
                 </div>
@@ -58,7 +58,7 @@ export default function Services() {
                 <div className="border-0 shadow-2xl rounded-2xl w-100 h-50 hover:-translate-y-2 transition-all duration-300 ease-in-out cursor-pointer">
                     <i className="fa-regular fa-star text-[#38BDF8] pl-5 pt-7 text-2xl"></i>
                     <p className="font-bold pl-5 pt-5">Ratings & reviews</p>
-                    <p className="w-90 pl-5 pt-2">
+                    <p className="w-90 pl-5 pt-2 text-[#333b46] font-semibold">
                         Patients with a completed appointment can rate and review their doctor.
                     </p>
                 </div>
@@ -66,7 +66,7 @@ export default function Services() {
                 <div className="border-0 shadow-2xl rounded-2xl w-100 h-50 hover:-translate-y-2 transition-all duration-300 ease-in-out cursor-pointer">
                     <i className="fa-regular fa-newspaper text-[#38BDF8] pl-5 pt-7 text-2xl"></i>
                     <p className="font-bold pl-5 pt-5">Health articles</p>
-                    <p className="w-90 pl-5 pt-2">
+                    <p className="w-90 pl-5 pt-2 text-[#333b46] font-semibold">
                         Doctors publish articles that an admin reviews before they appear publicly.
                     </p>
                 </div>
@@ -74,7 +74,7 @@ export default function Services() {
                 <div className="border-0 shadow-2xl rounded-2xl w-100 h-50 hover:-translate-y-2 transition-all duration-300 ease-in-out cursor-pointer">
                     <i className="fa-regular fa-bell text-[#38BDF8] pl-5 pt-7 text-2xl"></i>
                     <p className="font-bold pl-5 pt-5">Notifications</p>
-                    <p className="w-90 pl-5 pt-2">
+                    <p className="w-90 pl-5 pt-2 text-[#333b46] font-semibold">
                         In-app alerts for appointments, verification and prescriptions.
                     </p>
                 </div>
@@ -82,7 +82,7 @@ export default function Services() {
                 <div className="border-0 shadow-2xl rounded-2xl w-100 h-50 hover:-translate-y-2 transition-all duration-300 ease-in-out cursor-pointer">
                     <i className="fa-solid fa-video text-[#38BDF8] pl-5 pt-7 text-2xl"></i>
                     <p className="font-bold pl-5 pt-5">Video consultation</p>
-                    <p className="w-90 pl-5 pt-2">
+                    <p className="w-90 pl-5 pt-2 text-[#333b46] font-semibold">
                         Doctors who enable it can see patients over a secure, peer-to-peer video call. Not recorded.
                     </p>
                 </div>
@@ -90,7 +90,7 @@ export default function Services() {
                 <div className="border-0 shadow-2xl rounded-2xl w-100 h-50 hover:-translate-y-2 transition-all duration-300 ease-in-out cursor-pointer">
                     <i className="fa-solid fa-vial-virus text-[#38BDF8] pl-5 pt-7 text-2xl"></i>
                     <p className="font-bold pl-5 pt-5">Lab test booking Coming soon</p>
-                    <p className="w-90 pl-5 pt-2">
+                    <p className="w-90 pl-5 pt-2 text-[#333b46] font-semibold">
                         Planned for a future release. Not available yet.
                     </p>
                 </div>

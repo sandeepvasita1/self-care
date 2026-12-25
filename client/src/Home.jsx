@@ -9,7 +9,7 @@ export default function Home() {
             Online Doctor Appointment & Healthcare Management
           </p>
           <p className="text-6xl font-bold text-white">Quality healthcare, </p>
-          <p className="text-6xl font-bold text-[#14b8a6]">just a click away</p>
+          <p className="text-6xl font-bold text-[#38BDF8]">just a click away</p>
 
           <p className="w-120 text-lg text-[#cbd5e1]">
             Book appointments, consult verified doctors and manage your health
@@ -50,25 +50,25 @@ export default function Home() {
         <div className="max-w-100 text-2xl grid grid-cols-2 gap-4 p-6 rounded-3xl bg-white/10 border-2 border-white/20">
           <div className="p-5 rounded-2xl bg-white/10 text-center gap-4 outline-1 outline-white/20">
             <p>
-              <i className="fa-solid fa-user-check text-[#14b8a6]"></i>
+              <i className="fa-solid fa-user-check text-[#38BDF8]"></i>
             </p>
             <p className="text-sm font-semibold text-white">Verified doctors</p>
           </div>
           <div className="p-5 rounded-2xl bg-white/10 text-center gap-4 outline-1 outline-white/20">
             <p>
-              <i className="fa-regular fa-calendar-check text-[#14b8a6]"></i>
+              <i className="fa-regular fa-calendar-check text-[#38BDF8]"></i>
             </p>
             <p className="text-sm font-semibold text-white">Instant booking</p>
           </div>
           <div className="p-5 rounded-2xl bg-white/10 text-center gap-4 outline-1 outline-white/20">
             <p>
-              <i className="fa-solid fa-file-medical text-[#14b8a6]"></i>
+              <i className="fa-solid fa-file-medical text-[#38BDF8]"></i>
             </p>
             <p className="text-sm font-semibold text-white">Health records</p>
           </div>
           <div className="p-5 rounded-2xl bg-white/10 text-center gap-4 outline-1 outline-white/20">
             <p>
-              <i className="fa-solid fa-video text-[#14b8a6]"></i>
+              <i className="fa-solid fa-video text-[#38BDF8]"></i>
             </p>
             <p className="text-sm font-semibold text-white">
               Video consultation
@@ -85,8 +85,8 @@ export default function Home() {
         </div>
         <div className="grid grid-cols-4 gap-4">
           <div className="p-5 flex flex-col gap-3 rounded-2xl shadow-[0_0_20px_rgba(0,0,0,0.3)] transition-all hover:-translate-y-2">
-            <p className="bg-[#befff7] w-fit p-3 rounded-lg">
-              <i className="fa-solid fa-stethoscope text-[#38BDF8]"></i>
+            <p className=" w-fit p-3 rounded-lg">
+              <i className="fa-solid fa-stethoscope text-[#38BDF8] text-2xl"></i>
             </p>
             <p className="text-lg font-bold">Find specialist doctors</p>
             <p className="text-[#333b46] font-semibold">
@@ -95,8 +95,8 @@ export default function Home() {
             </p>
           </div>
           <div className="p-5 flex flex-col gap-3 rounded-2xl shadow-[0_0_20px_rgba(0,0,0,0.3)] transition-all hover:-translate-y-2">
-            <p className="bg-[#befff7] w-fit p-3 rounded-lg">
-              <i className="fa-solid fa-calendar-check text-[#38BDF8]"></i>
+            <p className=" w-fit p-3 rounded-lg">
+              <i className="fa-solid fa-calendar-check text-[#38BDF8] text-2xl"></i>
             </p>
             <p className="text-lg font-bold">Book in minutes</p>
             <p className="text-[#333b46] font-semibold">
@@ -104,8 +104,8 @@ export default function Home() {
             </p>
           </div>
           <div className="p-5 flex flex-col gap-3 rounded-2xl shadow-[0_0_20px_rgba(0,0,0,0.3)] transition-all hover:-translate-y-2">
-            <p className="bg-[#befff7] w-fit p-3 rounded-lg">
-              <i className="fa-solid fa-file-medical  text-[#38BDF8]"></i>
+            <p className=" w-fit p-3 rounded-lg">
+              <i className="fa-solid fa-file-medical  text-[#38BDF8] text-2xl"></i>
             </p>
             <p className="text-lg font-bold">Health records</p>
             <p className="text-[#333b46] font-semibold">
@@ -114,11 +114,11 @@ export default function Home() {
             </p>
           </div>
           <div className="p-5 flex flex-col gap-3 rounded-2xl shadow-[0_0_20px_rgba(0,0,0,0.3)] transition-all hover:-translate-y-2">
-            <p className="bg-[#befff7] w-fit p-3 rounded-lg">
-              <i className="fa-solid fa-wallet  text-[#38BDF8]"></i>
+            <p className=" w-fit p-3 rounded-lg">
+              <i className="fa-solid fa-wallet  text-[#38BDF8] text-2xl"></i>
             </p>
             <p className="text-lg font-bold">Online payments</p>
-            <p className=" font-semibold">
+            <p className=" text-[#333b46] font-semibold">
               See fees upfront and keep a clear payment history.
             </p>
           </div>
@@ -132,7 +132,7 @@ export default function Home() {
           </div>
           <div>
             <Link to="/doctors" className="border border-black/40 p-2 px-4 rounded-xl">
-              View All<i className="fa-solid fa-arrow-right text-[#14b8a6]"></i>
+              View All<i className="fa-solid fa-arrow-right text-[#38BDF8]"></i>
             </Link>
           </div>
         </div>
@@ -142,8 +142,8 @@ export default function Home() {
         </div>
         <div className="grid grid-cols-4 gap-4 text-sm">
           <div className="p-5 flex gap-3">
-            <p className="bg-[#befff7] w-fit h-fit p-3 rounded-lg">
-              <i className="fa-regular fa-square-check text-[#14b8a6]"></i>
+            <p className=" w-fit h-fit p-3 rounded-lg">
+              <i className="fa-regular fa-square-check text-[#38BDF8] text-2xl "></i>
             </p>
             <div>
               <p className="text-lg font-bold">Verified doctors</p>
@@ -154,8 +154,8 @@ export default function Home() {
             </div>
           </div>
           <div className="p-5 flex gap-3">
-            <p className="bg-[#befff7] w-fit h-fit p-3 rounded-lg">
-              <i className="fa-solid fa-lock  text-[#14b8a6]"></i>
+            <p className="w-fit h-fit p-3 rounded-lg">
+              <i className="fa-solid fa-lock  text-[#38BDF8] text-2xl"></i>
             </p>
             <div>
               <p className="text-lg font-bold">Private by design</p>
@@ -166,8 +166,8 @@ export default function Home() {
             </div>
           </div>
           <div className="p-5 flex gap-3">
-            <p className="bg-[#befff7] w-fit h-fit p-3 rounded-lg">
-              <i className="fa-regular fa-clock  text-[#14b8a6]"></i>
+            <p className=" w-fit h-fit p-3 rounded-lg">
+              <i className="fa-regular fa-clock text-[#38BDF8] text-2xl"></i>
             </p>
             <div>
               <p className="text-lg font-bold">Real-time slots</p>
@@ -178,8 +178,8 @@ export default function Home() {
             </div>
           </div>
           <div className="p-5 flex gap-3">
-            <p className="bg-[#befff7] w-fit h-fit p-3 rounded-lg">
-              <i className="fa-regular fa-star  text-[#14b8a6]"></i>
+            <p className=" w-fit h-fit p-3 rounded-lg">
+              <i className="fa-regular fa-star  text-[#38BDF8] text-2xl"></i>
             </p>
             <div>
               <p className="text-lg font-bold">Honest reviews</p>
@@ -195,12 +195,12 @@ export default function Home() {
           </div>
           <div>
             <Link to="/doctors" className="border border-black/40 p-2 px-4 rounded-xl">
-              All Articles <i className="fa-solid fa-arrow-right text-[#14b8a6]"></i>
+              All Articles <i className="fa-solid fa-arrow-right text-[#38BDF8]"></i>
             </Link>
           </div>
         </div>
         <div>{/* article will appeare here */}</div>
-        <div className="bg-linear-to-r from-[#0EA5E9] to-[#14b8a6] rounded-2xl p-15 flex flex-col  items-center gap-4 text-white">
+        <div className="bg-linear-to-r from-[#0F172A] to-[#38BDF8] rounded-2xl p-15 flex flex-col  items-center gap-4 text-white">
           <p className="text-4xl font-bold">Ready to take care of your health?</p>
           <p className="flex flex-col items-center"><p>Create a free account and book your first appointment today.</p><p>Are you a doctor? Join our verified network.</p></p>
           <p className="flex gap-4">
