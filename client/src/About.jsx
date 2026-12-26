@@ -26,10 +26,10 @@ export default function About()
             <p className="font-bold pl-5 pt-5">Our approach</p>
             <p className="w-79 pl-5 pt-2 text-[#333b46] font-semibold">Digital records, verified doctors and transparent availability replace manual registers and repeated paperwork.</p>
         </div>
-        <div className="col-span-3 w-270 border-0 shadow-2xl rounded-2xl h-70  hover:-translate-y-2  transition-all duration-300 ease-in-out cursor-pointer pb-5">
+        <div className="col-span-3 w-262 border-0 shadow-2xl rounded-2xl h-70  hover:-translate-y-2  transition-all duration-300 ease-in-out cursor-pointer pb-5">
             <p><i className="fa-solid fa-file-medical  text-[#38BDF8] pl-5 text-2xl pt-5" ></i></p>
             <p className="font-bold pl-5 pt-5">The project</p>
-            <p className="w-270 min-w-0 pl-5 pt-5 text-[#333b46] font-semibold text-1x1">Self-Care is a BCA Final Year Project (academic year 2026–27) by students of President Institute of Computer Application, affiliated to Gujarat University, developed during industrial project training at Clickaway IT Solutions, Ahmedabad. It is built with React, Tailwind CSS, Node.js, Express.js and MongoDB.
+            <p className="w-260 min-w-0 pl-5 pt-5 text-[#333b46] font-semibold text-1x1">Self-Care is a BCA Final Year Project (academic year 2026–27) by students of President Institute of Computer Application, affiliated to Gujarat University, developed during industrial project training at Clickaway IT Solutions, Ahmedabad. It is built with React, Tailwind CSS, Node.js, Express.js and MongoDB.
                 <br></br>
 
 Planned future scope: AI-based doctor recommendation, mobile apps, online lab-test booking and advanced prescription management. These are not part of the current release.</p>

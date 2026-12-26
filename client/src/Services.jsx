@@ -5,7 +5,7 @@ export default function Services() {
     return (
         <div className="ml-16 w-[calc(100%-4rem)]">
 
-            <div className="text-center ">
+            <div className="text-center">
                 <h1 className="font-bold text-4xl">Our Services</h1>
 
                 <h4 className="font-semibold pt-5 pb-20">
